@@ -1,0 +1,7 @@
+# Compiled output
+/target/
+*.csv
+
+# VSCode
+*.code-workspace
+.zip
